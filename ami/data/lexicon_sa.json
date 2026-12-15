@@ -1,0 +1,940 @@
+{
+ "language": "sa",
+ "entries": [
+  {
+   "forms": [
+    "व्यास"
+   ],
+   "type": "PERSON",
+   "meaning": "महाभारतस्य रचयिता ऋषिः",
+   "en": "Vyasa – sage who composed the Mahabharata"
+  },
+  {
+   "forms": [
+    "वाल्मीकि"
+   ],
+   "type": "PERSON",
+   "meaning": "रामायणस्य रचयिता आदिकविः",
+   "en": "Valmiki – first poet, author of the Ramayana"
+  },
+  {
+   "forms": [
+    "पाणिनि",
+    "पाणिनेः"
+   ],
+   "type": "PERSON",
+   "meaning": "अष्टाध्याय्याः रचयिता वैयाकरणः",
+   "en": "Panini – grammarian, author of the Ashtadhyayi"
+  },
+  {
+   "forms": [
+    "कालिदास"
+   ],
+   "type": "PERSON",
+   "meaning": "शाकुन्तलस्य रघुवंशस्य च कविः",
+   "en": "Kalidasa – poet of Shakuntala and Raghuvamsha"
+  },
+  {
+   "forms": [
+    "चरक"
+   ],
+   "type": "PERSON",
+   "meaning": "आयुर्वेदस्य आचार्यः, चरकसंहितायाः कर्ता",
+   "en": "Charaka – Ayurveda teacher, author of the Charaka Samhita"
+  },
+  {
+   "forms": [
+    "सुश्रुत"
+   ],
+   "type": "PERSON",
+   "meaning": "शल्यचिकित्सायाः आचार्यः",
+   "en": "Sushruta – teacher of surgery"
+  },
+  {
+   "forms": [
+    "आर्यभट"
+   ],
+   "type": "PERSON",
+   "meaning": "गणितज्ञः ज्योतिषाचार्यः च",
+   "en": "Aryabhata – mathematician and astronomer"
+  },
+  {
+   "forms": [
+    "वराहमिहिर"
+   ],
+   "type": "PERSON",
+   "meaning": "बृहत्संहितायाः रचयिता ज्योतिषी",
+   "en": "Varahamihira – astrologer, author of the Brihat Samhita"
+  },
+  {
+   "forms": [
+    "शङ्कराचार्य",
+    "शंकराचार्य"
+   ],
+   "type": "PERSON",
+   "meaning": "अद्वैतवेदान्तस्य आचार्यः",
+   "en": "Shankaracharya – teacher of Advaita Vedanta"
+  },
+  {
+   "forms": [
+    "अशोक",
+    "प्रियदर्शी",
+    "देवानांप्रिय"
+   ],
+   "type": "PERSON",
+   "meaning": "मौर्यवंशस्य धर्मप्रियः सम्राट्",
+   "en": "Ashoka – righteous Maurya emperor"
+  },
+  {
+   "forms": [
+    "चन्द्रगुप्त"
+   ],
+   "type": "PERSON",
+   "meaning": "प्राचीनः भारतीयः सम्राट्",
+   "en": "Chandragupta – ancient Indian emperor"
+  },
+  {
+   "forms": [
+    "समुद्रगुप्त"
+   ],
+   "type": "PERSON",
+   "meaning": "गुप्तवंशस्य विजयी सम्राट्",
+   "en": "Samudragupta – conquering Gupta emperor"
+  },
+  {
+   "forms": [
+    "विक्रमादित्य"
+   ],
+   "type": "PERSON",
+   "meaning": "प्रसिद्धः राजा",
+   "en": "Vikramaditya – famous king"
+  },
+  {
+   "forms": [
+    "सञ्जय",
+    "संजय"
+   ],
+   "type": "PERSON",
+   "meaning": "धृतराष्ट्रस्य सारथिः, युद्धस्य वक्ता",
+   "en": "Sanjaya – Dhritarashtra's charioteer, narrator of the war"
+  },
+  {
+   "forms": [
+    "अर्जुन"
+   ],
+   "type": "PERSON",
+   "meaning": "पाण्डवेषु धनुर्धरः",
+   "en": "Arjuna – the archer among the Pandavas"
+  },
+  {
+   "forms": [
+    "युधिष्ठिर"
+   ],
+   "type": "PERSON",
+   "meaning": "ज्येष्ठः पाण्डवः",
+   "en": "Yudhishthira – eldest of the Pandavas"
+  },
+  {
+   "forms": [
+    "पाण्डव"
+   ],
+   "type": "DYNASTY",
+   "meaning": "पाण्डोः पुत्राः",
+   "en": "Pandavas – the sons of Pandu"
+  },
+  {
+   "forms": [
+    "मौर्य"
+   ],
+   "type": "DYNASTY",
+   "meaning": "प्राचीनः राजवंशः",
+   "en": "Maurya – ancient royal dynasty"
+  },
+  {
+   "forms": [
+    "गुप्तवंश",
+    "गुप्तस्य"
+   ],
+   "type": "DYNASTY",
+   "meaning": "गुप्तानां राजवंशः",
+   "en": "Gupta dynasty – royal dynasty of the Guptas"
+  },
+  {
+   "forms": [
+    "चोल"
+   ],
+   "type": "DYNASTY",
+   "meaning": "दक्षिणदेशस्य राजवंशः",
+   "en": "Chola – South Indian royal dynasty"
+  },
+  {
+   "forms": [
+    "पल्लव"
+   ],
+   "type": "DYNASTY",
+   "meaning": "काञ्च्याः राजवंशः",
+   "en": "Pallava – royal dynasty of Kanchi"
+  },
+  {
+   "forms": [
+    "चालुक्य"
+   ],
+   "type": "DYNASTY",
+   "meaning": "दक्षिणापथस्य राजवंशः",
+   "en": "Chalukya – royal dynasty of the Deccan"
+  },
+  {
+   "forms": [
+    "इक्ष्वाकु"
+   ],
+   "type": "DYNASTY",
+   "meaning": "रामस्य वंशः",
+   "en": "Ikshvaku – the dynasty of Rama"
+  },
+  {
+   "forms": [
+    "अयोध्या",
+    "अयोध्यायाम्"
+   ],
+   "type": "PLACE",
+   "meaning": "रामस्य नगरी",
+   "en": "Ayodhya – city of Rama"
+  },
+  {
+   "forms": [
+    "मथुरा",
+    "मथुरायाम्"
+   ],
+   "type": "PLACE",
+   "meaning": "कृष्णस्य जन्मस्थानम्",
+   "en": "Mathura – birthplace of Krishna"
+  },
+  {
+   "forms": [
+    "काशी",
+    "काश्याम्",
+    "वाराणसी"
+   ],
+   "type": "PLACE",
+   "meaning": "गङ्गातीरे पुण्यनगरी",
+   "en": "Kashi (Varanasi) – holy city on the Ganga"
+  },
+  {
+   "forms": [
+    "पाटलिपुत्र"
+   ],
+   "type": "PLACE",
+   "meaning": "मौर्याणां राजधानी",
+   "en": "Pataliputra – capital of the Mauryas"
+  },
+  {
+   "forms": [
+    "उज्जयिनी",
+    "उज्जयिन्याम्"
+   ],
+   "type": "PLACE",
+   "meaning": "मालवदेशस्य नगरी",
+   "en": "Ujjayini (Ujjain) – city of Malwa"
+  },
+  {
+   "forms": [
+    "काञ्ची",
+    "काञ्च्याम्",
+    "कांची"
+   ],
+   "type": "PLACE",
+   "meaning": "पल्लवानां राजधानी",
+   "en": "Kanchi – capital of the Pallavas"
+  },
+  {
+   "forms": [
+    "कुरुक्षेत्र"
+   ],
+   "type": "PLACE",
+   "meaning": "महाभारतयुद्धस्य भूमिः",
+   "en": "Kurukshetra – battlefield of the Mahabharata war"
+  },
+  {
+   "forms": [
+    "प्रयाग"
+   ],
+   "type": "PLACE",
+   "meaning": "गङ्गायमुनयोः सङ्गमः",
+   "en": "Prayaga – confluence of the Ganga and Yamuna"
+  },
+  {
+   "forms": [
+    "तक्षशिला"
+   ],
+   "type": "PLACE",
+   "meaning": "प्राचीनं विद्यापीठम्",
+   "en": "Takshashila – ancient seat of learning"
+  },
+  {
+   "forms": [
+    "नालन्दा"
+   ],
+   "type": "PLACE",
+   "meaning": "प्राचीनं विद्यापीठम्",
+   "en": "Nalanda – ancient seat of learning"
+  },
+  {
+   "forms": [
+    "हिमालय",
+    "हिमवत्"
+   ],
+   "type": "PLACE",
+   "meaning": "उत्तरदिशि महान् पर्वतः",
+   "en": "Himalaya – great mountain range in the north"
+  },
+  {
+   "forms": [
+    "गङ्गा",
+    "गंगा"
+   ],
+   "type": "PLACE",
+   "meaning": "पवित्रा नदी",
+   "en": "Ganga – sacred river"
+  },
+  {
+   "forms": [
+    "शिव"
+   ],
+   "type": "DEITY",
+   "meaning": "महादेवः, त्रिमूर्तिषु एकः",
+   "en": "Shiva – the great god, one of the Trimurti"
+  },
+  {
+   "forms": [
+    "विष्णु",
+    "विष्णवे"
+   ],
+   "type": "DEITY",
+   "meaning": "जगतः पालकः देवः",
+   "en": "Vishnu – god who preserves the world"
+  },
+  {
+   "forms": [
+    "ब्रह्मा",
+    "ब्रह्मणा"
+   ],
+   "type": "DEITY",
+   "meaning": "सृष्टिकर्ता देवः",
+   "en": "Brahma – the creator god"
+  },
+  {
+   "forms": [
+    "इन्द्र"
+   ],
+   "type": "DEITY",
+   "meaning": "देवानां राजा",
+   "en": "Indra – king of the gods"
+  },
+  {
+   "forms": [
+    "अग्नि"
+   ],
+   "type": "DEITY",
+   "meaning": "यज्ञस्य देवः, अनलः",
+   "en": "Agni – god of fire and sacrifice"
+  },
+  {
+   "forms": [
+    "सरस्वती"
+   ],
+   "type": "DEITY",
+   "meaning": "विद्यायाः देवी",
+   "en": "Saraswati – goddess of learning"
+  },
+  {
+   "forms": [
+    "लक्ष्मी"
+   ],
+   "type": "DEITY",
+   "meaning": "सम्पत्तेः देवी",
+   "en": "Lakshmi – goddess of wealth"
+  },
+  {
+   "forms": [
+    "गणेश"
+   ],
+   "type": "DEITY",
+   "meaning": "विघ्नहर्ता देवः",
+   "en": "Ganesha – remover of obstacles"
+  },
+  {
+   "forms": [
+    "पार्वती"
+   ],
+   "type": "DEITY",
+   "meaning": "शिवस्य पत्नी",
+   "en": "Parvati – wife of Shiva"
+  },
+  {
+   "forms": [
+    "परमेश्वर"
+   ],
+   "type": "DEITY",
+   "meaning": "शिवः, परमः ईश्वरः",
+   "en": "Parameshvara – the Supreme Lord, Shiva"
+  },
+  {
+   "forms": [
+    "वेद"
+   ],
+   "type": "TEXT",
+   "meaning": "प्राचीनतमाः पवित्राः ग्रन्थाः",
+   "en": "Veda – the oldest sacred texts"
+  },
+  {
+   "forms": [
+    "ऋग्वेद"
+   ],
+   "type": "TEXT",
+   "meaning": "प्रथमः वेदः",
+   "en": "Rigveda – the first Veda"
+  },
+  {
+   "forms": [
+    "उपनिषद्",
+    "उपनिषत्"
+   ],
+   "type": "TEXT",
+   "meaning": "वेदान्तस्य ग्रन्थः",
+   "en": "Upanishad – philosophical text of Vedanta"
+  },
+  {
+   "forms": [
+    "महाभारत"
+   ],
+   "type": "TEXT",
+   "meaning": "व्यासेन रचितम् इतिहासकाव्यम्",
+   "en": "Mahabharata – epic composed by Vyasa"
+  },
+  {
+   "forms": [
+    "रामायण"
+   ],
+   "type": "TEXT",
+   "meaning": "वाल्मीकिना रचितं रामस्य चरितम्",
+   "en": "Ramayana – story of Rama composed by Valmiki"
+  },
+  {
+   "forms": [
+    "भगवद्गीता",
+    "गीता"
+   ],
+   "type": "TEXT",
+   "meaning": "कृष्णस्य उपदेशः",
+   "en": "Bhagavad Gita – Krishna's teaching"
+  },
+  {
+   "forms": [
+    "अष्टाध्यायी"
+   ],
+   "type": "TEXT",
+   "meaning": "पाणिनेः व्याकरणग्रन्थः",
+   "en": "Ashtadhyayi – Panini's grammar"
+  },
+  {
+   "forms": [
+    "चरकसंहिता"
+   ],
+   "type": "TEXT",
+   "meaning": "आयुर्वेदस्य मुख्यः ग्रन्थः",
+   "en": "Charaka Samhita – main text of Ayurveda"
+  },
+  {
+   "forms": [
+    "सुश्रुतसंहिता"
+   ],
+   "type": "TEXT",
+   "meaning": "शल्यचिकित्सायाः ग्रन्थः",
+   "en": "Sushruta Samhita – text on surgery"
+  },
+  {
+   "forms": [
+    "बृहत्संहिता"
+   ],
+   "type": "TEXT",
+   "meaning": "वराहमिहिरस्य ज्योतिषग्रन्थः",
+   "en": "Brihat Samhita – Varahamihira's astrological text"
+  },
+  {
+   "forms": [
+    "शाकुन्तल"
+   ],
+   "type": "TEXT",
+   "meaning": "कालिदासस्य नाटकम्",
+   "en": "Shakuntala – Kalidasa's play"
+  },
+  {
+   "forms": [
+    "पुराण"
+   ],
+   "type": "TEXT",
+   "meaning": "प्राचीनकथानां ग्रन्थः",
+   "en": "Purana – book of ancient legends"
+  },
+  {
+   "forms": [
+    "अर्थशास्त्र"
+   ],
+   "type": "TEXT",
+   "meaning": "राजनीतेः ग्रन्थः",
+   "en": "Arthashastra – treatise on statecraft"
+  },
+  {
+   "forms": [
+    "ताम्रपत्र"
+   ],
+   "type": "TEXT",
+   "meaning": "ताम्रफलके लिखितं दानपत्रम्",
+   "en": "copper-plate grant – gift deed written on a copper plate"
+  },
+  {
+   "forms": [
+    "प्रशस्ति"
+   ],
+   "type": "TEXT",
+   "meaning": "राज्ञः स्तुतिलेखः",
+   "en": "prashasti – inscription praising a king"
+  },
+  {
+   "forms": [
+    "धर्मलिपि"
+   ],
+   "type": "TEXT",
+   "meaning": "धर्मस्य विषये राजलेखः",
+   "en": "dharma edict – royal edict about righteousness"
+  },
+  {
+   "forms": [
+    "संवत्",
+    "शकवर्ष"
+   ],
+   "type": "ERA",
+   "meaning": "वर्षगणनायाः पद्धतिः",
+   "en": "Samvat / Shaka era – system of counting years"
+  },
+  {
+   "forms": [
+    "कलियुग"
+   ],
+   "type": "ERA",
+   "meaning": "चतुर्थं युगम्",
+   "en": "Kali Yuga – the fourth age"
+  },
+  {
+   "forms": [
+    "महाराजाधिराज"
+   ],
+   "type": "TITLE",
+   "meaning": "राज्ञां राजा, सम्राट्",
+   "en": "Maharajadhiraja – king of kings, emperor"
+  },
+  {
+   "forms": [
+    "महाराज"
+   ],
+   "type": "TITLE",
+   "meaning": "महान् राजा",
+   "en": "Maharaja – great king"
+  },
+  {
+   "forms": [
+    "ऋषि"
+   ],
+   "type": "TITLE",
+   "meaning": "मन्त्रद्रष्टा ज्ञानी",
+   "en": "rishi – seer, sage"
+  },
+  {
+   "forms": [
+    "आचार्य"
+   ],
+   "type": "TITLE",
+   "meaning": "गुरुः, शिक्षकः",
+   "en": "acharya – teacher"
+  },
+  {
+   "forms": [
+    "सामन्त"
+   ],
+   "type": "TITLE",
+   "meaning": "अधीनः राजा",
+   "en": "samanta – subordinate king, vassal"
+  },
+  {
+   "forms": [
+    "ग्रामसभा"
+   ],
+   "type": "TITLE",
+   "meaning": "ग्रामस्य जनसमितिः",
+   "en": "village assembly – council of the village people"
+  },
+  {
+   "forms": [
+    "सूर्य"
+   ],
+   "type": "ASTRO",
+   "meaning": "दिनस्य प्रकाशकः ग्रहः",
+   "en": "Surya – the Sun"
+  },
+  {
+   "forms": [
+    "चन्द्र"
+   ],
+   "type": "ASTRO",
+   "meaning": "रात्रौ प्रकाशमानः ग्रहः",
+   "en": "Chandra – the Moon"
+  },
+  {
+   "forms": [
+    "मङ्गल",
+    "बुध",
+    "शुक्र",
+    "शनि"
+   ],
+   "type": "ASTRO",
+   "meaning": "नवग्रहेषु एकः",
+   "en": "planet – one of the nine planets"
+  },
+  {
+   "forms": [
+    "नक्षत्र"
+   ],
+   "type": "ASTRO",
+   "meaning": "आकाशे तारकासमूहः (२७)",
+   "en": "nakshatra – lunar mansion (27 star groups)"
+  },
+  {
+   "forms": [
+    "राशि"
+   ],
+   "type": "ASTRO",
+   "meaning": "आकाशस्य द्वादशः भागः",
+   "en": "rashi – zodiac sign, one of twelve"
+  },
+  {
+   "forms": [
+    "ग्रहण"
+   ],
+   "type": "ASTRO",
+   "meaning": "सूर्यस्य चन्द्रस्य वा आच्छादनम्",
+   "en": "eclipse – covering of the Sun or Moon"
+  },
+  {
+   "forms": [
+    "पञ्चाङ्ग"
+   ],
+   "type": "ASTRO",
+   "meaning": "तिथिवारादीनां पञ्च अङ्गानि",
+   "en": "panchanga – almanac of five elements (tithi, day, etc.)"
+  },
+  {
+   "forms": [
+    "समवेताः",
+    "समवेता"
+   ],
+   "type": "ARCHAIC",
+   "modern": "मिलिताः",
+   "meaning": "एकत्र आगताः",
+   "en": "assembled, gathered together"
+  },
+  {
+   "forms": [
+    "युयुत्सवः"
+   ],
+   "type": "ARCHAIC",
+   "modern": "योद्धुम् इच्छन्तः",
+   "meaning": "युद्धं कर्तुम् इच्छन्तः",
+   "en": "eager to fight"
+  },
+  {
+   "forms": [
+    "किमकुर्वत"
+   ],
+   "type": "ARCHAIC",
+   "modern": "किम् अकुर्वन्",
+   "meaning": "किं कृतवन्तः",
+   "en": "what did they do?"
+  },
+  {
+   "forms": [
+    "मामकाः"
+   ],
+   "type": "ARCHAIC",
+   "modern": "मम पुत्राः",
+   "meaning": "मदीयाः जनाः",
+   "en": "my people, my sons"
+  },
+  {
+   "forms": [
+    "अग्निमीळे",
+    "ईळे"
+   ],
+   "type": "ARCHAIC",
+   "modern": "अग्निं स्तौमि",
+   "meaning": "स्तुतिं करोमि",
+   "en": "I praise (Agni)"
+  },
+  {
+   "forms": [
+    "ऋत्विजम्"
+   ],
+   "type": "ARCHAIC",
+   "modern": "यज्ञकर्तारम्",
+   "meaning": "यज्ञं कारयति यः",
+   "en": "the priest who performs the sacrifice"
+  },
+  {
+   "forms": [
+    "रत्नधातमम्"
+   ],
+   "type": "ARCHAIC",
+   "modern": "धनस्य दातारम्",
+   "meaning": "रत्नानि ददाति यः",
+   "en": "the best giver of treasures"
+  },
+  {
+   "forms": [
+    "वास्यम्",
+    "वास्यमिदं"
+   ],
+   "type": "ARCHAIC",
+   "modern": "व्याप्तम्",
+   "meaning": "आच्छादितम्",
+   "en": "is pervaded, covered"
+  },
+  {
+   "forms": [
+    "भुञ्जीथा",
+    "भुञ्जीथाः"
+   ],
+   "type": "ARCHAIC",
+   "modern": "भुङ्क्ष्व",
+   "meaning": "उपभोगं कुरु",
+   "en": "enjoy (it)"
+  },
+  {
+   "forms": [
+    "गृधः"
+   ],
+   "type": "ARCHAIC",
+   "modern": "लोभं कुरु",
+   "meaning": "लोभं मा कुरु",
+   "en": "do not covet"
+  },
+  {
+   "forms": [
+    "गमय"
+   ],
+   "type": "ARCHAIC",
+   "modern": "नय",
+   "meaning": "प्रापय",
+   "en": "lead (me)"
+  },
+  {
+   "forms": [
+    "मोक्ष"
+   ],
+   "type": "ARCHAIC",
+   "modern": "मुक्तिः",
+   "meaning": "संसारात् मुक्तिः",
+   "en": "liberation, moksha"
+  },
+  {
+   "forms": [
+    "पुरुषार्थ"
+   ],
+   "type": "ARCHAIC",
+   "modern": "जीवनलक्ष्यम्",
+   "meaning": "धर्म-अर्थ-काम-मोक्षाः",
+   "en": "the goals of human life"
+  },
+  {
+   "forms": [
+    "भेषज"
+   ],
+   "type": "ARCHAIC",
+   "modern": "औषधम्",
+   "meaning": "रोगनाशकं द्रव्यम्",
+   "en": "medicine"
+  },
+  {
+   "forms": [
+    "व्याधि",
+    "व्याधी"
+   ],
+   "type": "ARCHAIC",
+   "modern": "रोगः",
+   "meaning": "शरीरस्य पीडा",
+   "en": "disease"
+  },
+  {
+   "forms": [
+    "आतुर"
+   ],
+   "type": "ARCHAIC",
+   "modern": "रोगी",
+   "meaning": "रोगेण पीडितः",
+   "en": "patient, the sick person"
+  },
+  {
+   "forms": [
+    "विकारप्रशमन"
+   ],
+   "type": "ARCHAIC",
+   "modern": "रोगस्य शान्तिः",
+   "meaning": "रोगनाशः",
+   "en": "curing of disease"
+  },
+  {
+   "forms": [
+    "लङ्घन"
+   ],
+   "type": "ARCHAIC",
+   "modern": "उपवासः",
+   "meaning": "भोजनस्य त्यागः",
+   "en": "fasting"
+  },
+  {
+   "forms": [
+    "रसायन"
+   ],
+   "type": "ARCHAIC",
+   "modern": "बलवर्धकम् औषधम्",
+   "meaning": "आयुः वर्धयति यत्",
+   "en": "rejuvenating tonic"
+  },
+  {
+   "forms": [
+    "दोष"
+   ],
+   "type": "ARCHAIC",
+   "modern": "वातपित्तकफाः",
+   "meaning": "शरीरस्य त्रयः धातवः",
+   "en": "the three bodily humours (vata, pitta, kapha)"
+  },
+  {
+   "forms": [
+    "व्रण"
+   ],
+   "type": "ARCHAIC",
+   "modern": "क्षतम्",
+   "meaning": "शरीरे घातः",
+   "en": "wound"
+  },
+  {
+   "forms": [
+    "अभिधीयते"
+   ],
+   "type": "ARCHAIC",
+   "modern": "कथ्यते",
+   "meaning": "उच्यते",
+   "en": "is called, is said"
+  },
+  {
+   "forms": [
+    "सिध्यन्ति"
+   ],
+   "type": "ARCHAIC",
+   "modern": "सफलानि भवन्ति",
+   "meaning": "पूर्णानि भवन्ति",
+   "en": "are accomplished, succeed"
+  },
+  {
+   "forms": [
+    "वागर्थाविव"
+   ],
+   "type": "ARCHAIC",
+   "modern": "शब्दः अर्थः च इव",
+   "meaning": "वाक् च अर्थः च यथा",
+   "en": "like word and meaning"
+  },
+  {
+   "forms": [
+    "सम्पृक्तौ"
+   ],
+   "type": "ARCHAIC",
+   "modern": "संयुक्तौ",
+   "meaning": "मिलितौ",
+   "en": "joined together"
+  },
+  {
+   "forms": [
+    "अगमः"
+   ],
+   "type": "ARCHAIC",
+   "modern": "प्राप्नुहि",
+   "meaning": "गच्छ",
+   "en": "go, reach"
+  },
+  {
+   "forms": [
+    "अवधीः"
+   ],
+   "type": "ARCHAIC",
+   "modern": "अहनः",
+   "meaning": "मारितवान्",
+   "en": "you killed"
+  },
+  {
+   "forms": [
+    "उत्कीर्णा",
+    "उत्कीर्ण"
+   ],
+   "type": "ARCHAIC",
+   "modern": "लिखिता",
+   "meaning": "शिलायां खनिता",
+   "en": "engraved (on stone)"
+  },
+  {
+   "forms": [
+    "दीनार"
+   ],
+   "type": "ARCHAIC",
+   "modern": "मुद्रा",
+   "meaning": "सुवर्णस्य नाणकम्",
+   "en": "dinara, gold coin"
+  },
+  {
+   "forms": [
+    "ग्राह्यः",
+    "ग्रहीतव्यः"
+   ],
+   "type": "ARCHAIC",
+   "modern": "स्वीकर्तव्यः",
+   "meaning": "ग्रहणीयः",
+   "en": "is to be accepted"
+  },
+  {
+   "forms": [
+    "करः"
+   ],
+   "type": "ARCHAIC",
+   "modern": "शुल्कम्",
+   "meaning": "राज्ञे देयं धनम्",
+   "en": "tax"
+  },
+  {
+   "forms": [
+    "देवालय"
+   ],
+   "type": "ARCHAIC",
+   "modern": "मन्दिरम्",
+   "meaning": "देवस्य गृहम्",
+   "en": "temple"
+  },
+  {
+   "forms": [
+    "स्वस्ति"
+   ],
+   "type": "ARCHAIC",
+   "modern": "शुभम् अस्तु",
+   "meaning": "मङ्गलवचनम्",
+   "en": "may it be auspicious (svasti)"
+  }
+ ]
+}

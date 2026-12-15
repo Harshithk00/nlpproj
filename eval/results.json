@@ -1,0 +1,314 @@
+{
+  "ocr": {
+    "rows": [
+      {
+        "sample": "sa_ayurveda",
+        "image": "clean",
+        "none": 0.03,
+        "none_lang_ok": true,
+        "otsu": 0.03,
+        "otsu_lang_ok": true,
+        "sauvola": 0.015,
+        "sauvola_lang_ok": true
+      },
+      {
+        "sample": "sa_ayurveda",
+        "image": "aged",
+        "none": 0.045,
+        "none_lang_ok": true,
+        "otsu": 0.045,
+        "otsu_lang_ok": true,
+        "sauvola": 0.03,
+        "sauvola_lang_ok": true
+      },
+      {
+        "sample": "sa_gita",
+        "image": "clean",
+        "none": 0.014,
+        "none_lang_ok": true,
+        "otsu": 0.014,
+        "otsu_lang_ok": true,
+        "sauvola": 0.0,
+        "sauvola_lang_ok": true
+      },
+      {
+        "sample": "sa_gita",
+        "image": "aged",
+        "none": 0.014,
+        "none_lang_ok": true,
+        "otsu": 0.014,
+        "otsu_lang_ok": true,
+        "sauvola": 0.0,
+        "sauvola_lang_ok": true
+      },
+      {
+        "sample": "sa_inscription",
+        "image": "clean",
+        "none": 0.012,
+        "none_lang_ok": true,
+        "otsu": 0.012,
+        "otsu_lang_ok": true,
+        "sauvola": 0.0,
+        "sauvola_lang_ok": true
+      },
+      {
+        "sample": "sa_inscription",
+        "image": "aged",
+        "none": 0.048,
+        "none_lang_ok": true,
+        "otsu": 0.012,
+        "otsu_lang_ok": true,
+        "sauvola": 0.0,
+        "sauvola_lang_ok": true
+      },
+      {
+        "sample": "sa_jyotisha",
+        "image": "clean",
+        "none": 0.019,
+        "none_lang_ok": true,
+        "otsu": 0.019,
+        "otsu_lang_ok": true,
+        "sauvola": 0.019,
+        "sauvola_lang_ok": true
+      },
+      {
+        "sample": "sa_jyotisha",
+        "image": "aged",
+        "none": 0.056,
+        "none_lang_ok": true,
+        "otsu": 0.0,
+        "otsu_lang_ok": true,
+        "sauvola": 0.0,
+        "sauvola_lang_ok": true
+      },
+      {
+        "sample": "ta_astro",
+        "image": "clean",
+        "none": 0.0,
+        "none_lang_ok": true,
+        "otsu": 0.0,
+        "otsu_lang_ok": true,
+        "sauvola": 0.0,
+        "sauvola_lang_ok": true
+      },
+      {
+        "sample": "ta_astro",
+        "image": "aged",
+        "none": 0.0,
+        "none_lang_ok": true,
+        "otsu": 0.0,
+        "otsu_lang_ok": true,
+        "sauvola": 0.0,
+        "sauvola_lang_ok": true
+      },
+      {
+        "sample": "ta_chola",
+        "image": "clean",
+        "none": 0.014,
+        "none_lang_ok": true,
+        "otsu": 0.014,
+        "otsu_lang_ok": true,
+        "sauvola": 0.014,
+        "sauvola_lang_ok": true
+      },
+      {
+        "sample": "ta_chola",
+        "image": "aged",
+        "none": 0.014,
+        "none_lang_ok": true,
+        "otsu": 0.014,
+        "otsu_lang_ok": true,
+        "sauvola": 0.014,
+        "sauvola_lang_ok": true
+      },
+      {
+        "sample": "ta_kural",
+        "image": "clean",
+        "none": 0.0,
+        "none_lang_ok": true,
+        "otsu": 0.0,
+        "otsu_lang_ok": true,
+        "sauvola": 0.0,
+        "sauvola_lang_ok": true
+      },
+      {
+        "sample": "ta_kural",
+        "image": "aged",
+        "none": 0.0,
+        "none_lang_ok": true,
+        "otsu": 0.0,
+        "otsu_lang_ok": true,
+        "sauvola": 0.0,
+        "sauvola_lang_ok": true
+      },
+      {
+        "sample": "ta_siddha",
+        "image": "clean",
+        "none": 0.0,
+        "none_lang_ok": true,
+        "otsu": 0.0,
+        "otsu_lang_ok": true,
+        "sauvola": 0.0,
+        "sauvola_lang_ok": true
+      },
+      {
+        "sample": "ta_siddha",
+        "image": "aged",
+        "none": 0.0,
+        "none_lang_ok": true,
+        "otsu": 0.0,
+        "otsu_lang_ok": true,
+        "sauvola": 0.0,
+        "sauvola_lang_ok": true
+      }
+    ],
+    "mean_cer_aged": {
+      "none": 0.022,
+      "otsu": 0.011,
+      "sauvola": 0.005
+    },
+    "lang_id_accuracy": 1.0
+  },
+  "classifier": {
+    "sa": {
+      "n": 40,
+      "char_ngram_svm_accuracy": 0.65,
+      "macro_f1": 0.648,
+      "word_tfidf_nb_baseline_accuracy": 0.4,
+      "per_class_f1": {
+        "ASTRONOMY": 0.8,
+        "INSCRIPTION": 0.778,
+        "LITERATURE": 0.571,
+        "MEDICINE": 0.533,
+        "RELIGION": 0.556
+      },
+      "confusion": [
+        [
+          6,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          7,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          4,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          0,
+          4,
+          2
+        ],
+        [
+          0,
+          1,
+          2,
+          0,
+          5
+        ]
+      ],
+      "labels": [
+        "ASTRONOMY",
+        "INSCRIPTION",
+        "LITERATURE",
+        "MEDICINE",
+        "RELIGION"
+      ]
+    },
+    "ta": {
+      "n": 40,
+      "char_ngram_svm_accuracy": 0.725,
+      "macro_f1": 0.719,
+      "word_tfidf_nb_baseline_accuracy": 0.425,
+      "per_class_f1": {
+        "ASTRONOMY": 0.8,
+        "INSCRIPTION": 0.889,
+        "LITERATURE": 0.533,
+        "MEDICINE": 0.706,
+        "RELIGION": 0.667
+      },
+      "confusion": [
+        [
+          6,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          8,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          2,
+          2
+        ],
+        [
+          0,
+          1,
+          1,
+          6,
+          0
+        ],
+        [
+          1,
+          0,
+          2,
+          0,
+          5
+        ]
+      ],
+      "labels": [
+        "ASTRONOMY",
+        "INSCRIPTION",
+        "LITERATURE",
+        "MEDICINE",
+        "RELIGION"
+      ]
+    }
+  },
+  "ner": {
+    "sa": {
+      "tp": 15,
+      "fp": 0,
+      "fn": 5,
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1": 0.857
+    },
+    "ta": {
+      "tp": 15,
+      "fp": 0,
+      "fn": 4,
+      "precision": 1.0,
+      "recall": 0.789,
+      "f1": 0.882
+    },
+    "all": {
+      "tp": 30,
+      "fp": 0,
+      "fn": 9,
+      "precision": 1.0,
+      "recall": 0.769,
+      "f1": 0.87
+    }
+  }
+}

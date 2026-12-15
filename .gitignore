@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+models/classifier_*.pkl
+.pytest_cache/
+.env
+.DS_Store

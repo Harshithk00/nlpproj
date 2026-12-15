@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ancient Manuscript Intelligence System</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header>
+  <h1>Ancient Manuscript Intelligence System</h1>
+  <p>Sanskrit &amp; Tamil · OCR → Named-entity recognition → Topic classification → Simplified explanation → English</p>
+</header>
+<main>
+<form method="post" enctype="multipart/form-data" class="card">
+  <div class="row">
+    <label>Manuscript image <input type="file" name="image" accept="image/*"></label>
+    <label>or a sample
+      <select name="sample"><option value="">—</option>
+      {% for s in samples %}<option {% if form.sample==s %}selected{% endif %}>{{ s }}</option>{% endfor %}</select>
+    </label>
+    <label>Language
+      <select name="lang">
+        {% for v,l in [('auto','Auto-detect'),('sa','Sanskrit'),('ta','Tamil')] %}
+        <option value="{{v}}" {% if form.lang==v %}selected{% endif %}>{{l}}</option>{% endfor %}
+      </select>
+    </label>
+  </div>
+  <label>…or paste text
+    <textarea name="text" rows="4" placeholder="धर्मक्षेत्रे कुरुक्षेत्रे …  /  அகர முதல எழுத்தெல்லாம் …">{{ form.text }}</textarea>
+  </label>
+  <div class="row">
+    <label class="inline"><input type="checkbox" name="en" {% if form.en %}checked{% endif %}> full English translation (Gemini)</label>
+    <label class="inline"><input type="checkbox" name="llm" {% if form.llm %}checked{% endif %}> same-language paraphrase (Gemini)</label>
+    <button>Analyse</button>
+  </div>
+  {% if not tess %}<p class="warn">Tesseract not found: image OCR is disabled, text analysis still works.</p>{% endif %}
+</form>
+
+{% if error %}<p class="error card">{{ error }}</p>{% endif %}
+
+{% if result %}
+<section class="grid">
+  {% if img %}<div class="card"><h2>1 · Manuscript</h2><img src="data:image/png;base64,{{ img }}" alt="manuscript"></div>{% endif %}
+  <div class="card">
+    <h2>{% if img %}2 · OCR text{% else %}Text{% endif %}</h2>
+    <p class="meta">{{ 'Sanskrit (Devanagari)' if result.lang=='sa' else 'Tamil' }}
+      {% if result.ocr %}· OCR confidence {{ result.ocr.confidence }} · {{ result.ocr.seconds }} s{% endif %}</p>
+    <div class="script">{{ marked|safe }}</div>
+    <p class="legend">{% for k,c in colors.items() %}<span style="--c:{{c}}">{{k}}</span>{% endfor %}</p>
+  </div>
+  <div class="card">
+    <h2>3 · Topic</h2>
+    <p class="topic">{{ result.topic.label_native }} <small>({{ result.topic.label_en }})</small></p>
+    {% for s in result.topic.scores %}
+      <div class="bar"><span>{{ s.en }}</span><i style="width:{{ (s.p*100)|round(1) }}%"></i><b>{{ '%.0f'|format(s.p*100) }}%</b></div>
+    {% endfor %}
+  </div>
+  <div class="card">
+    <h2>4 · Historical words &amp; entities</h2>
+    <table><tr><th>Word</th><th>Type</th><th>Meaning (same language)</th><th>English</th></tr>
+    {% for e in result.entities %}
+      <tr><td class="script">{{ e.text }}</td><td><span class="tag" style="--c:{{ colors[e.type] }}">{{ e.type }}</span></td>
+      <td class="script">{{ e.meaning }}{% if e.modern %} → <b>{{ e.modern }}</b>{% endif %}</td>
+      <td>{{ e.en }}</td></tr>
+    {% else %}<tr><td colspan="4">No entities found.</td></tr>{% endfor %}
+    </table>
+  </div>
+  <div class="card wide">
+    <h2>5 · Simplified explanation</h2>
+    {% set ex = result.explanation %}
+    <h3>{{ ex.headings.summary }}</h3>
+    <ul class="script">{% for s in ex.summary %}<li>{{ s }}</li>{% endfor %}</ul>
+    <h3>{{ ex.headings.simple }}</h3>
+    <ul class="script">{% for s in ex.simplified %}<li>{{ s }}</li>{% endfor %}</ul>
+    {% if ex.llm %}<h3>LLM</h3><p class="script">{{ ex.llm }}</p>{% endif %}
+  </div>
+  {% set en = result.english %}
+  <div class="card wide">
+    <h2>6 · English</h2>
+    <h3>Summary</h3>
+    <ul>{% for s in en.summary %}<li>{{ s }}</li>{% endfor %}</ul>
+    {% if en.translation %}
+      <h3>Translation</h3>
+      <p class="translation">{{ en.translation }}</p>
+      <p class="meta">Machine translation by Google {{ en.model }}. Names and archaic words follow the
+        lexicon; check other words against the word-by-word meaning below.</p>
+      {% if en.words %}<details><summary>Word-by-word meaning</summary><table>
+        {% for w in en.words %}<tr><td class="script">{{ w.word }}</td><td>{{ w.en }}</td></tr>{% endfor %}
+      </table></details>{% endif %}
+    {% elif en.error %}<p class="meta">{{ en.error }}</p>{% endif %}
+  </div>
+</section>
+{% endif %}
+</main>
+</body>
+</html>

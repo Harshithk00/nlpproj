@@ -1,0 +1,922 @@
+{
+ "language": "ta",
+ "entries": [
+  {
+   "forms": [
+    "திருவள்ளுவர்",
+    "வள்ளுவர்"
+   ],
+   "type": "PERSON",
+   "meaning": "திருக்குறளை எழுதிய புலவர்",
+   "en": "Thiruvalluvar – poet who wrote the Thirukkural"
+  },
+  {
+   "forms": [
+    "இளங்கோ அடிகள்",
+    "இளங்கோவடிகள்"
+   ],
+   "type": "PERSON",
+   "meaning": "சிலப்பதிகாரத்தை இயற்றிய சேர இளவரசர்",
+   "en": "Ilango Adigal – Chera prince who composed the Silappatikaram"
+  },
+  {
+   "forms": [
+    "கம்பர்"
+   ],
+   "type": "PERSON",
+   "meaning": "கம்பராமாயணத்தை இயற்றிய கவிஞர்",
+   "en": "Kambar – poet who composed the Kamba Ramayanam"
+  },
+  {
+   "forms": [
+    "ஔவையார்",
+    "ஔவை"
+   ],
+   "type": "PERSON",
+   "meaning": "ஆத்திசூடி பாடிய பெண் புலவர்",
+   "en": "Avvaiyar – woman poet who sang the Aathichoodi"
+  },
+  {
+   "forms": [
+    "அகத்தியர்"
+   ],
+   "type": "PERSON",
+   "meaning": "சித்த மருத்துவத்தின் முதல் சித்தர்",
+   "en": "Agathiyar – first Siddhar of Siddha medicine"
+  },
+  {
+   "forms": [
+    "தொல்காப்பியர்"
+   ],
+   "type": "PERSON",
+   "meaning": "தொல்காப்பியம் எழுதிய இலக்கண ஆசிரியர்",
+   "en": "Tolkappiyar – grammarian, author of the Tolkappiyam"
+  },
+  {
+   "forms": [
+    "கண்ணகி"
+   ],
+   "type": "PERSON",
+   "meaning": "சிலப்பதிகாரத்தின் தலைவி",
+   "en": "Kannagi – heroine of the Silappatikaram"
+  },
+  {
+   "forms": [
+    "கோவலன்"
+   ],
+   "type": "PERSON",
+   "meaning": "கண்ணகியின் கணவன்",
+   "en": "Kovalan – husband of Kannagi"
+  },
+  {
+   "forms": [
+    "இராசராச",
+    "இராஜராஜ",
+    "ராஜராஜ"
+   ],
+   "type": "PERSON",
+   "meaning": "தஞ்சைப் பெரிய கோயிலைக் கட்டிய சோழ அரசன்",
+   "en": "Rajaraja – Chola king who built the Thanjavur Big Temple"
+  },
+  {
+   "forms": [
+    "இராஜேந்திர",
+    "இராசேந்திர",
+    "ராஜேந்திர"
+   ],
+   "type": "PERSON",
+   "meaning": "இராசராசனின் மகனான சோழ அரசன்",
+   "en": "Rajendra – Chola king, son of Rajaraja"
+  },
+  {
+   "forms": [
+    "கரிகால"
+   ],
+   "type": "PERSON",
+   "meaning": "கல்லணை கட்டிய சோழ அரசன்",
+   "en": "Karikala – Chola king who built the Kallanai dam"
+  },
+  {
+   "forms": [
+    "சேரன் செங்குட்டுவன்",
+    "செங்குட்டுவன்"
+   ],
+   "type": "PERSON",
+   "meaning": "சேர நாட்டு அரசன்",
+   "en": "Cheran Senguttuvan – king of the Chera land"
+  },
+  {
+   "forms": [
+    "நாயன்மார்"
+   ],
+   "type": "PERSON",
+   "meaning": "சிவனைப் பாடிய அடியார்கள் (63)",
+   "en": "Nayanmars – the 63 saints who sang of Shiva"
+  },
+  {
+   "forms": [
+    "ஆழ்வார்"
+   ],
+   "type": "PERSON",
+   "meaning": "திருமாலைப் பாடிய அடியார்கள் (12)",
+   "en": "Alvars – the 12 saints who sang of Vishnu"
+  },
+  {
+   "forms": [
+    "சித்தர்"
+   ],
+   "type": "PERSON",
+   "meaning": "மருத்துவமும் யோகமும் அறிந்த ஞானிகள்",
+   "en": "Siddhars – sages versed in medicine and yoga"
+  },
+  {
+   "forms": [
+    "சோழ"
+   ],
+   "type": "DYNASTY",
+   "meaning": "காவிரிக் கரையை ஆண்ட அரச மரபு",
+   "en": "Chola – dynasty that ruled the Kaveri delta"
+  },
+  {
+   "forms": [
+    "சேர"
+   ],
+   "type": "DYNASTY",
+   "meaning": "மேற்குக் கரையை ஆண்ட அரச மரபு",
+   "en": "Chera – dynasty that ruled the west coast"
+  },
+  {
+   "forms": [
+    "பாண்டிய"
+   ],
+   "type": "DYNASTY",
+   "meaning": "மதுரையை ஆண்ட அரச மரபு",
+   "en": "Pandya – dynasty that ruled Madurai"
+  },
+  {
+   "forms": [
+    "பல்லவ"
+   ],
+   "type": "DYNASTY",
+   "meaning": "காஞ்சியை ஆண்ட அரச மரபு",
+   "en": "Pallava – dynasty that ruled Kanchi"
+  },
+  {
+   "forms": [
+    "மதுரை"
+   ],
+   "type": "PLACE",
+   "meaning": "பாண்டியர்களின் தலைநகர்",
+   "en": "Madurai – capital of the Pandyas"
+  },
+  {
+   "forms": [
+    "தஞ்சாவூர்",
+    "தஞ்சை"
+   ],
+   "type": "PLACE",
+   "meaning": "சோழர்களின் தலைநகர்",
+   "en": "Thanjavur – capital of the Cholas"
+  },
+  {
+   "forms": [
+    "காஞ்சி",
+    "காஞ்சிபுரம்"
+   ],
+   "type": "PLACE",
+   "meaning": "பல்லவர்களின் தலைநகர்",
+   "en": "Kanchipuram – capital of the Pallavas"
+  },
+  {
+   "forms": [
+    "உறையூர்"
+   ],
+   "type": "PLACE",
+   "meaning": "பழைய சோழர் தலைநகர்",
+   "en": "Uraiyur – early Chola capital"
+  },
+  {
+   "forms": [
+    "பூம்புகார்",
+    "புகார்"
+   ],
+   "type": "PLACE",
+   "meaning": "சோழர்களின் துறைமுக நகரம்",
+   "en": "Poompuhar – port city of the Cholas"
+  },
+  {
+   "forms": [
+    "கங்கைகொண்ட சோழபுர",
+    "கங்கைகொண்டசோழபுர"
+   ],
+   "type": "PLACE",
+   "meaning": "இராஜேந்திர சோழனின் தலைநகர்",
+   "en": "Gangaikonda Cholapuram – capital of Rajendra Chola"
+  },
+  {
+   "forms": [
+    "காவிரி"
+   ],
+   "type": "PLACE",
+   "meaning": "சோழ நாட்டு ஆறு",
+   "en": "Kaveri – river of the Chola land"
+  },
+  {
+   "forms": [
+    "வைகை"
+   ],
+   "type": "PLACE",
+   "meaning": "மதுரை வழியாக ஓடும் ஆறு",
+   "en": "Vaigai – river flowing through Madurai"
+  },
+  {
+   "forms": [
+    "கங்கை"
+   ],
+   "type": "PLACE",
+   "meaning": "வட இந்தியாவின் புனித ஆறு",
+   "en": "Ganga – sacred river of North India"
+  },
+  {
+   "forms": [
+    "இலங்கை"
+   ],
+   "type": "PLACE",
+   "meaning": "தெற்கே உள்ள தீவு நாடு",
+   "en": "Lanka – island country to the south"
+  },
+  {
+   "forms": [
+    "சிவன்",
+    "சிவனை",
+    "சிவம்",
+    "சிவமும்"
+   ],
+   "type": "DEITY",
+   "meaning": "சைவர்கள் வணங்கும் முதற் கடவுள்",
+   "en": "Shiva – supreme god worshipped by Shaivites"
+  },
+  {
+   "forms": [
+    "முருகன்"
+   ],
+   "type": "DEITY",
+   "meaning": "குன்றுகளில் உறையும் தமிழ்க் கடவுள்",
+   "en": "Murugan – Tamil god who dwells on the hills"
+  },
+  {
+   "forms": [
+    "திருமால்"
+   ],
+   "type": "DEITY",
+   "meaning": "வைணவர்கள் வணங்கும் கடவுள் (விஷ்ணு)",
+   "en": "Thirumal (Vishnu) – god worshipped by Vaishnavites"
+  },
+  {
+   "forms": [
+    "கொற்றவை"
+   ],
+   "type": "DEITY",
+   "meaning": "போர்க் கடவுளான பெண் தெய்வம்",
+   "en": "Kotravai – goddess of war"
+  },
+  {
+   "forms": [
+    "இந்திரன்"
+   ],
+   "type": "DEITY",
+   "meaning": "தேவர்களின் அரசன்",
+   "en": "Indra – king of the gods"
+  },
+  {
+   "forms": [
+    "நமச்சிவாய"
+   ],
+   "type": "DEITY",
+   "meaning": "சிவனை வணங்கும் ஐந்தெழுத்து மந்திரம்",
+   "en": "Namasivaya – five-syllable mantra worshipping Shiva"
+  },
+  {
+   "forms": [
+    "திருக்குறள்"
+   ],
+   "type": "TEXT",
+   "meaning": "வள்ளுவர் எழுதிய அறநூல் (1330 குறள்கள்)",
+   "en": "Thirukkural – book of ethics by Valluvar (1330 couplets)"
+  },
+  {
+   "forms": [
+    "தொல்காப்பியம்"
+   ],
+   "type": "TEXT",
+   "meaning": "மிகப் பழைய தமிழ் இலக்கண நூல்",
+   "en": "Tolkappiyam – oldest Tamil grammar"
+  },
+  {
+   "forms": [
+    "சிலப்பதிகாரம்"
+   ],
+   "type": "TEXT",
+   "meaning": "கண்ணகியின் கதை கூறும் காப்பியம்",
+   "en": "Silappatikaram – epic telling the story of Kannagi"
+  },
+  {
+   "forms": [
+    "மணிமேகலை"
+   ],
+   "type": "TEXT",
+   "meaning": "பௌத்தக் காப்பியம்",
+   "en": "Manimekalai – Buddhist epic"
+  },
+  {
+   "forms": [
+    "புறநானூறு",
+    "புறநானூற்று"
+   ],
+   "type": "TEXT",
+   "meaning": "போரும் அரசும் பற்றிய சங்கப் பாடல் தொகுப்பு",
+   "en": "Purananuru – Sangam anthology on war and kingship"
+  },
+  {
+   "forms": [
+    "அகநானூறு"
+   ],
+   "type": "TEXT",
+   "meaning": "காதல் பற்றிய சங்கப் பாடல் தொகுப்பு",
+   "en": "Akananuru – Sangam anthology on love"
+  },
+  {
+   "forms": [
+    "தேவாரம்"
+   ],
+   "type": "TEXT",
+   "meaning": "நாயன்மார்கள் பாடிய சிவப் பாடல்கள்",
+   "en": "Thevaram – Shiva hymns sung by the Nayanmars"
+  },
+  {
+   "forms": [
+    "திவ்யப் பிரபந்தம்",
+    "திவ்வியப் பிரபந்தம்"
+   ],
+   "type": "TEXT",
+   "meaning": "ஆழ்வார்கள் பாடிய பாடல்கள்",
+   "en": "Divya Prabandham – hymns sung by the Alvars"
+  },
+  {
+   "forms": [
+    "கம்பராமாயணம்"
+   ],
+   "type": "TEXT",
+   "meaning": "கம்பர் தமிழில் பாடிய இராமாயணம்",
+   "en": "Kamba Ramayanam – the Ramayana sung in Tamil by Kambar"
+  },
+  {
+   "forms": [
+    "பஞ்சாங்க"
+   ],
+   "type": "ASTRO",
+   "meaning": "திதி வாரம் முதலிய ஐந்து உறுப்புகள் கொண்ட நாட்காட்டி",
+   "en": "panchangam – almanac with five parts such as tithi and day"
+  },
+  {
+   "forms": [
+    "செப்பேடு",
+    "செப்பேட்டில்"
+   ],
+   "type": "TEXT",
+   "meaning": "செம்புத் தகட்டில் எழுதிய ஆவணம்",
+   "en": "copper-plate grant – document written on a copper plate"
+  },
+  {
+   "forms": [
+    "கல்வெட்டு",
+    "கல்வெட்டை"
+   ],
+   "type": "TEXT",
+   "meaning": "கல்லில் செதுக்கிய எழுத்து",
+   "en": "inscription – writing carved in stone"
+  },
+  {
+   "forms": [
+    "யாண்டு"
+   ],
+   "type": "ERA",
+   "modern": "ஆண்டு",
+   "meaning": "அரசன் ஆட்சி செய்த ஆண்டு",
+   "en": "regnal year – year of the king's reign"
+  },
+  {
+   "forms": [
+    "ஸ்வஸ்திஸ்ரீ",
+    "ஸ்வஸ்தி ஸ்ரீ"
+   ],
+   "type": "ARCHAIC",
+   "modern": "நலம் உண்டாகுக",
+   "meaning": "கல்வெட்டின் தொடக்க வாழ்த்து",
+   "en": "hail and prosperity (opening blessing of an inscription)"
+  },
+  {
+   "forms": [
+    "கேசரிவன்ம"
+   ],
+   "type": "TITLE",
+   "meaning": "சோழ அரசர்களின் பட்டப்பெயர்",
+   "en": "Kesarivarman – title of the Chola kings"
+  },
+  {
+   "forms": [
+    "உடையார்"
+   ],
+   "type": "TITLE",
+   "meaning": "தலைவர் / அரசர் என்ற பட்டம்",
+   "en": "Udaiyar – title meaning lord or king"
+  },
+  {
+   "forms": [
+    "மன்னன்",
+    "மன்னனின்"
+   ],
+   "type": "TITLE",
+   "modern": "அரசன்",
+   "meaning": "நாட்டை ஆள்பவன்",
+   "en": "king – ruler of the land"
+  },
+  {
+   "forms": [
+    "வேந்தன்"
+   ],
+   "type": "TITLE",
+   "modern": "அரசன்",
+   "meaning": "முடியுடைய அரசன்",
+   "en": "king – crowned king"
+  },
+  {
+   "forms": [
+    "புலவர்"
+   ],
+   "type": "TITLE",
+   "meaning": "பாட்டு இயற்றும் கவிஞர்",
+   "en": "poet – composer of poems"
+  },
+  {
+   "forms": [
+    "சபையார்",
+    "சபை"
+   ],
+   "type": "TITLE",
+   "modern": "ஊர்க் குழு",
+   "meaning": "ஊரை நிர்வகித்த மக்கள் குழு",
+   "en": "village assembly – council that governed the village"
+  },
+  {
+   "forms": [
+    "அந்தணர்"
+   ],
+   "type": "TITLE",
+   "meaning": "வேதம் ஓதுவோர்",
+   "en": "Brahmins – those who recite the Vedas"
+  },
+  {
+   "forms": [
+    "ஞாயிறு"
+   ],
+   "type": "ASTRO",
+   "modern": "சூரியன்",
+   "meaning": "பகலில் ஒளி தரும் கோள்",
+   "en": "Sun"
+  },
+  {
+   "forms": [
+    "திங்கள்"
+   ],
+   "type": "ASTRO",
+   "modern": "சந்திரன்",
+   "meaning": "நிலா",
+   "en": "Moon"
+  },
+  {
+   "forms": [
+    "செவ்வாய்",
+    "புதன்",
+    "வியாழன்",
+    "சனி"
+   ],
+   "type": "ASTRO",
+   "meaning": "ஒன்பது கோள்களில் ஒன்று",
+   "en": "planet – one of the nine planets"
+  },
+  {
+   "forms": [
+    "நட்சத்திர"
+   ],
+   "type": "ASTRO",
+   "meaning": "வானில் உள்ள விண்மீன் கூட்டம் (27)",
+   "en": "nakshatra – star group (27)"
+  },
+  {
+   "forms": [
+    "இராசி"
+   ],
+   "type": "ASTRO",
+   "meaning": "வானத்தின் பன்னிரண்டு பகுதிகளில் ஒன்று",
+   "en": "rasi – zodiac sign, one of twelve"
+  },
+  {
+   "forms": [
+    "கிரகண"
+   ],
+   "type": "ASTRO",
+   "meaning": "சூரியனோ சந்திரனோ மறைக்கப்படுதல்",
+   "en": "eclipse – hiding of the Sun or Moon"
+  },
+  {
+   "forms": [
+    "கோள்"
+   ],
+   "type": "ASTRO",
+   "modern": "கிரகம்",
+   "meaning": "வானில் நகரும் கோள்",
+   "en": "planet – heavenly body that moves in the sky"
+  },
+  {
+   "forms": [
+    "ஈந்தான்",
+    "ஈந்தார்"
+   ],
+   "type": "ARCHAIC",
+   "modern": "கொடுத்தான்",
+   "meaning": "வழங்கினான்",
+   "en": "gave, granted"
+  },
+  {
+   "forms": [
+    "நல்கினான்",
+    "நல்கினார்"
+   ],
+   "type": "ARCHAIC",
+   "modern": "கொடுத்தான்",
+   "meaning": "வழங்கினான்",
+   "en": "gave, bestowed"
+  },
+  {
+   "forms": [
+    "முதற்றே"
+   ],
+   "type": "ARCHAIC",
+   "modern": "முதலாகக் கொண்டது",
+   "meaning": "தொடக்கமாக உள்ளது",
+   "en": "has as its beginning"
+  },
+  {
+   "forms": [
+    "ஆதி பகவன்"
+   ],
+   "type": "ARCHAIC",
+   "modern": "முதற் கடவுள்",
+   "meaning": "உலகின் தொடக்கமான இறைவன்",
+   "en": "the primal God"
+  },
+  {
+   "forms": [
+    "உலகு"
+   ],
+   "type": "ARCHAIC",
+   "modern": "உலகம்",
+   "meaning": "இந்தப் பூமி",
+   "en": "the world"
+  },
+  {
+   "forms": [
+    "கேளிர்"
+   ],
+   "type": "ARCHAIC",
+   "modern": "உறவினர்",
+   "meaning": "சுற்றத்தார்",
+   "en": "relatives, kinsmen"
+  },
+  {
+   "forms": [
+    "தீதும்"
+   ],
+   "type": "ARCHAIC",
+   "modern": "தீமையும்",
+   "meaning": "கெட்டதும்",
+   "en": "evil too"
+  },
+  {
+   "forms": [
+    "பிறர்தர"
+   ],
+   "type": "ARCHAIC",
+   "modern": "மற்றவர் தருவதால்",
+   "meaning": "பிறரால்",
+   "en": "given by others"
+  },
+  {
+   "forms": [
+    "வாரா"
+   ],
+   "type": "ARCHAIC",
+   "modern": "வருவதில்லை",
+   "meaning": "வராது",
+   "en": "do not come"
+  },
+  {
+   "forms": [
+    "கசடற"
+   ],
+   "type": "ARCHAIC",
+   "modern": "குற்றம் இல்லாமல்",
+   "meaning": "பிழையின்றி",
+   "en": "without flaw"
+  },
+  {
+   "forms": [
+    "தக"
+   ],
+   "type": "ARCHAIC",
+   "modern": "ஏற்றபடி",
+   "meaning": "தகுந்தபடி",
+   "en": "fittingly, as is proper"
+  },
+  {
+   "forms": [
+    "இடுக்கண்"
+   ],
+   "type": "ARCHAIC",
+   "modern": "துன்பம்",
+   "meaning": "கஷ்டம்",
+   "en": "distress, suffering"
+  },
+  {
+   "forms": [
+    "களைவதாம்"
+   ],
+   "type": "ARCHAIC",
+   "modern": "நீக்குவதே",
+   "meaning": "போக்குவது",
+   "en": "removing"
+  },
+  {
+   "forms": [
+    "உடுக்கை"
+   ],
+   "type": "ARCHAIC",
+   "modern": "ஆடை",
+   "meaning": "உடுத்தும் துணி",
+   "en": "garment, clothing"
+  },
+  {
+   "forms": [
+    "ஆறுவது"
+   ],
+   "type": "ARCHAIC",
+   "modern": "தணிக்க வேண்டியது",
+   "meaning": "அடக்க வேண்டியது",
+   "en": "what must be calmed"
+  },
+  {
+   "forms": [
+    "செய"
+   ],
+   "type": "ARCHAIC",
+   "modern": "செய்ய",
+   "meaning": "செய்வதற்கு",
+   "en": "to do"
+  },
+  {
+   "forms": [
+    "அறம்"
+   ],
+   "type": "ARCHAIC",
+   "modern": "நல்ல செயல்",
+   "meaning": "நன்னெறி, தர்மம்",
+   "en": "virtue, dharma"
+  },
+  {
+   "forms": [
+    "வீடுபேறு"
+   ],
+   "type": "ARCHAIC",
+   "modern": "முக்தி",
+   "meaning": "பிறவியிலிருந்து விடுதலை",
+   "en": "liberation from rebirth"
+  },
+  {
+   "forms": [
+    "தொழுதனர்"
+   ],
+   "type": "ARCHAIC",
+   "modern": "வணங்கினர்",
+   "meaning": "கும்பிட்டனர்",
+   "en": "worshipped"
+  },
+  {
+   "forms": [
+    "அடியார்"
+   ],
+   "type": "ARCHAIC",
+   "modern": "பக்தர்கள்",
+   "meaning": "இறைவனை வணங்குவோர்",
+   "en": "devotees"
+  },
+  {
+   "forms": [
+    "தாள்"
+   ],
+   "type": "ARCHAIC",
+   "modern": "திருவடி",
+   "meaning": "பாதம்",
+   "en": "feet (of God)"
+  },
+  {
+   "forms": [
+    "அறிவிலார்"
+   ],
+   "type": "ARCHAIC",
+   "modern": "அறிவு இல்லாதவர்",
+   "meaning": "அறியாதவர்",
+   "en": "the ignorant"
+  },
+  {
+   "forms": [
+    "மிகினும்"
+   ],
+   "type": "ARCHAIC",
+   "modern": "அதிகமானாலும்",
+   "meaning": "கூடினாலும்",
+   "en": "even if it increases"
+  },
+  {
+   "forms": [
+    "குறையினும்"
+   ],
+   "type": "ARCHAIC",
+   "modern": "குறைந்தாலும்",
+   "meaning": "குறைந்தாலும்",
+   "en": "even if it decreases"
+  },
+  {
+   "forms": [
+    "நூலோர்"
+   ],
+   "type": "ARCHAIC",
+   "modern": "மருத்துவ நூல் அறிந்தோர்",
+   "meaning": "அறிஞர்கள்",
+   "en": "the learned (in medicine)"
+  },
+  {
+   "forms": [
+    "வளிமுதலா"
+   ],
+   "type": "ARCHAIC",
+   "modern": "வாதம் முதலான",
+   "meaning": "காற்று முதலிய",
+   "en": "beginning with wind (vata)"
+  },
+  {
+   "forms": [
+    "யாக்கைக்கு"
+   ],
+   "type": "ARCHAIC",
+   "modern": "உடலுக்கு",
+   "meaning": "உடம்பிற்கு",
+   "en": "for the body"
+  },
+  {
+   "forms": [
+    "அருந்தியது"
+   ],
+   "type": "ARCHAIC",
+   "modern": "உண்டது",
+   "meaning": "சாப்பிட்டது",
+   "en": "what has been eaten"
+  },
+  {
+   "forms": [
+    "உணின்"
+   ],
+   "type": "ARCHAIC",
+   "modern": "உண்டால்",
+   "meaning": "சாப்பிட்டால்",
+   "en": "if one eats"
+  },
+  {
+   "forms": [
+    "அற்றது"
+   ],
+   "type": "ARCHAIC",
+   "modern": "செரித்தது",
+   "meaning": "சீரணமானது",
+   "en": "digested"
+  },
+  {
+   "forms": [
+    "பிணி"
+   ],
+   "type": "ARCHAIC",
+   "modern": "நோய்",
+   "meaning": "உடல் துன்பம்",
+   "en": "disease"
+  },
+  {
+   "forms": [
+    "வாய்நாடி"
+   ],
+   "type": "ARCHAIC",
+   "modern": "சரியான வழியை அறிந்து",
+   "meaning": "தக்க மருந்தை ஆராய்ந்து",
+   "en": "seeking the right remedy"
+  },
+  {
+   "forms": [
+    "வாய்ப்ப"
+   ],
+   "type": "ARCHAIC",
+   "modern": "பொருந்தும்படி",
+   "meaning": "ஏற்றவாறு",
+   "en": "suitably"
+  },
+  {
+   "forms": [
+    "கடுக்காய்"
+   ],
+   "type": "ARCHAIC",
+   "modern": "ஹரீதகி மூலிகை",
+   "meaning": "மருந்துக் காய்",
+   "en": "chebulic myrobalan (haritaki herb)"
+  },
+  {
+   "forms": [
+    "கசாயம்"
+   ],
+   "type": "ARCHAIC",
+   "modern": "மூலிகைக் குடிநீர்",
+   "meaning": "காய்ச்சிய மருந்து நீர்",
+   "en": "herbal decoction"
+  },
+  {
+   "forms": [
+    "இறையிலி"
+   ],
+   "type": "ARCHAIC",
+   "modern": "வரி இல்லாத நிலம்",
+   "meaning": "அரசுக்கு வரி செலுத்தாத நிலம்",
+   "en": "tax-free land"
+  },
+  {
+   "forms": [
+    "தேவதான"
+   ],
+   "type": "ARCHAIC",
+   "modern": "கோயில் நிலம்",
+   "meaning": "கோயிலுக்குக் கொடுத்த நிலம்",
+   "en": "temple land (devadana)"
+  },
+  {
+   "forms": [
+    "பிரமதேய"
+   ],
+   "type": "ARCHAIC",
+   "modern": "அந்தணர் நிலம்",
+   "meaning": "அந்தணருக்குக் கொடுத்த நிலம்",
+   "en": "land granted to Brahmins (brahmadeya)"
+  },
+  {
+   "forms": [
+    "நந்தா விளக்கு"
+   ],
+   "type": "ARCHAIC",
+   "modern": "அணையா விளக்கு",
+   "meaning": "எப்போதும் எரியும் விளக்கு",
+   "en": "perpetual lamp (never extinguished)"
+  },
+  {
+   "forms": [
+    "வேலி"
+   ],
+   "type": "ARCHAIC",
+   "modern": "நில அளவை",
+   "meaning": "சுமார் ஆறரை ஏக்கர் நிலம்",
+   "en": "veli – land measure of about 6.5 acres"
+  },
+  {
+   "forms": [
+    "கழஞ்சு"
+   ],
+   "type": "ARCHAIC",
+   "modern": "பொன் எடை அளவு",
+   "meaning": "தங்கம் அளக்கும் அலகு",
+   "en": "kalanju – unit for weighing gold"
+  },
+  {
+   "forms": [
+    "ஆணையிட்டார்"
+   ],
+   "type": "ARCHAIC",
+   "modern": "கட்டளையிட்டார்",
+   "meaning": "உத்தரவு கொடுத்தார்",
+   "en": "ordered, commanded"
+  }
+ ]
+}
